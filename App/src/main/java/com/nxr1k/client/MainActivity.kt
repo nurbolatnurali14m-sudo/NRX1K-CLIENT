@@ -1,7 +1,6 @@
 package com.nxr1k.client
 
 import android.app.Activity
-import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.LinearLayout
@@ -10,7 +9,6 @@ import android.graphics.Color
 import android.view.Gravity
 
 class MainActivity : Activity() {
-
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
 
@@ -25,7 +23,6 @@ class MainActivity : Activity() {
         title.textSize = 28f
         title.setTextColor(Color.WHITE)
         title.gravity = Gravity.CENTER
-
         layout.addView(title)
 
         val button = Button(this)
@@ -41,7 +38,6 @@ class MainActivity : Activity() {
         }
 
         layout.addView(button)
-
         setContentView(layout)
     }
 }
